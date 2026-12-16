@@ -1,0 +1,100 @@
+{% load static %}
+<main class="middle-section">
+    <div class="filter-tabs">
+        <button class="tab active" data-filter="all">All</button>
+        <button class="tab" data-filter="music">Music</button>
+        <button class="tab" data-filter="podcasts">Podcasts</button>
+    </div>
+
+    <div class="section-header">
+        <h2>Popular albums and singles</h2>
+        <a href="#" class="show-all">Show all</a>
+    </div>
+
+    <div class="song-grid">
+        <div class="song-card"
+             data-title="Aashiqui 2"
+             data-artist="Mithoon, Ankit Tiwari, Jeet Gannguli"
+             data-cover="{% static 'images/aashiqui2.jpg' %}"
+             data-video="{% static 'videos/aashiqui2.mp4' %}"
+             data-audio="{% static 'audios/aashiqui2.mp3' %}">
+            <div class="cover-wrap">
+                <img src="{% static 'images/aashiqui2.jpg' %}" alt="Aashiqui 2">
+                <button class="play-overlay">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="#000"><path d="M8 5v14l11-7z"/></svg>
+                </button>
+            </div>
+            <h3>Aashiqui 2</h3>
+            <p>Mithoon, Ankit Tiwari, Jeet Gannguli</p>
+        </div>
+
+        <div class="song-card"
+             data-title="Sanam Teri Kasam (Original Motion Picture Soundtrack)"
+             data-artist="Himesh Reshammiya, Ankit Tiwari, Palak Muchhal"
+             data-cover="{% static 'images/sanam_teri_kasam.jpg' %}"
+             data-video="{% static 'videos/sanam_teri_kasam.mp4' %}"
+             data-audio="{% static 'audios/sanam_teri_kasam.mp3' %}">
+            <div class="cover-wrap">
+                <img src="{% static 'images/sanam_teri_kasam.jpg' %}" alt="Sanam Teri Kasam">
+                <button class="play-overlay">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="#000"><path d="M8 5v14l11-7z"/></svg>
+                </button>
+            </div>
+            <h3>Sanam Teri Kasam (Original Motion...</h3>
+            <p>Himesh Reshammiya, Ankit Tiwari, Palak Muchhal</p>
+        </div>
+
+        <div class="song-card"
+             data-title="Finding Her"
+             data-artist="Kushagra, Bharath, Saaheal"
+             data-cover="{% static 'images/finding_her.jpg' %}"
+             data-video="{% static 'videos/finding_her.mp4' %}"
+             data-audio="{% static 'audios/finding_her.mp3' %}">
+            <div class="cover-wrap">
+                <img src="{% static 'images/finding_her.jpg' %}" alt="Finding Her">
+                <button class="play-overlay">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="#000"><path d="M8 5v14l11-7z"/></svg>
+                </button>
+            </div>
+            <h3>Finding Her</h3>
+            <p>Kushagra, Bharath, Saaheal</p>
+        </div>
+
+        <div class="song-card"
+             data-title="Raanjhan (From 'Do Patti')"
+             data-artist="Sachet-Parampara, Sachet Tandon"
+             data-cover="{% static 'images/raanjhan.jpg' %}"
+             data-video="{% static 'videos/raanjhan.mp4' %}"
+             data-audio="{% static 'audios/raanjhan.mp3' %}">
+            <div class="cover-wrap">
+                <img src="{% static 'images/raanjhan.jpg' %}" alt="Raanjhan">
+                <button class="play-overlay">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="#000"><path d="M8 5v14l11-7z"/></svg>
+                </button>
+            </div>
+            <h3>Raanjhan (From "Do Patti")</h3>
+            <p>Sachet-Parampara, Sachet Tandon</p>
+        </div>
+
+        <div class="song-card"
+             data-title="Tera Ban Jaunga"
+             data-artist="Akhil Sachdeva, Tulsi Kumar"
+             data-cover="{% static 'images/tera_ban_jaunga.jpg' %}"
+             data-video="{% static 'videos/tera_ban_jaunga.mp4' %}"
+             data-audio="{% static 'audios/tera_ban_jaunga.mp3' %}">
+            <div class="cover-wrap">
+                <img src="{% static 'images/tera_ban_jaunga.jpg' %}" alt="Tera Ban Jaunga">
+                <button class="play-overlay">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="#000"><path d="M8 5v14l11-7z"/></svg>
+                </button>
+            </div>
+            <h3>Tera Ban Jaunga</h3>
+            <p>Akhil Sachdeva, Tulsi Kumar</p>
+        </div>
+    </div>
+
+    <div class="section-header">
+        <h2>Editor's Picks: No-Skip Playlists</h2>
+        <a href="#" class="show-all">Show all</a>
+    </div>
+</main>

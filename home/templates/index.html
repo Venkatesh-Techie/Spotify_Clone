@@ -1,0 +1,18 @@
+{% extends "main.html" %}
+{% load static %}
+
+
+
+{% block content %}
+    <div class="app-container">
+        {% include "nav.html" %}
+
+        <div class="main-body">
+            {% include "left_section.html" %}
+            {% include "middle_section.html" %}
+            {% include "right_section.html" %}
+        </div>
+
+        {% include "footer.html" %}
+    </div>
+{% endblock %}

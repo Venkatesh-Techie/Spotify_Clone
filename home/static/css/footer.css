@@ -1,0 +1,210 @@
+.player-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #181818;
+    border-top: 1px solid #282828;
+    padding: 10px 16px;
+    height: 90px;
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 30%;
+    min-width: 180px;
+}
+
+.footer-cover {
+    width: 56px;
+    height: 56px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.footer-track-info h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 180px;
+}
+
+.footer-track-info p {
+    font-size: 12px;
+    color: #b3b3b3;
+}
+
+.footer-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 40%;
+    max-width: 720px;
+}
+
+.footer-controls {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icon-btn.small {
+    background: transparent;
+    width: 32px;
+    height: 32px;
+}
+
+.icon-btn.small:hover svg {
+    fill: #fff;
+}
+
+.play-btn {
+    background: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.play-btn:hover {
+    transform: scale(1.06);
+}
+
+.footer-seek {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.footer-seek span {
+    font-size: 11px;
+    color: #b3b3b3;
+    min-width: 32px;
+}
+
+#seekBar, #volumeBar {
+    /* -webkit-appearance: none; */
+    flex: 1;
+    height: 4px;
+    border-radius: 2px;
+    background: #4d4d4d;
+    outline: none;
+    cursor: pointer;
+}
+
+#seekBar::-webkit-slider-thumb, #volumeBar::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #fff;
+}
+
+.footer-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 30%;
+    min-width: 180px;
+    justify-content: flex-end;
+}
+
+.volume-control {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100px;
+}
+
+#seekBar {
+    -webkit-appearance: none;
+    appearance: none;
+    flex: 1;
+    height: 4px;
+    border-radius: 2px;
+    background: #4d4d4d;
+    outline: none;
+    cursor: pointer;
+    position: relative;
+    z-index: 10; /* Ensures clicking isn't blocked by overlay elements */
+}
+
+#seekBar::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #fff;
+    cursor: pointer;
+}
+
+#seekBar::-moz-range-thumb {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #fff;
+    cursor: pointer;
+    border: none;
+}
+#seekBar {
+    -webkit-appearance: none;
+    appearance: none;
+    flex: 1;
+    height: 4px;
+    border-radius: 2px;
+    /* Uses CSS variable --progress (defaults to 0%) to color the track */
+    background: linear-gradient(to right, #1ed760 0%, #1ed760 var(--progress, 0%), #4d4d4d var(--progress, 0%), #4d4d4d 100%);
+    outline: none;
+    cursor: pointer;
+    position: relative;
+    z-index: 10;
+    transition: background 0.1s ease;
+}
+
+/* Hide thumb by default like Spotify, show on hover */
+#seekBar::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #fff;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.1s ease;
+}
+
+#seekBar:hover::-webkit-slider-thumb {
+    opacity: 1;
+}
+
+#seekBar:hover {
+    /* Optional: turns green part slightly brighter on hover */
+    background: linear-gradient(to right, #1fdf64 0%, #1fdf64 var(--progress, 0%), #4d4d4d var(--progress, 0%), #4d4d4d 100%);
+}
+
+#seekBar::-moz-range-thumb {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #fff;
+    cursor: pointer;
+    border: none;
+    opacity: 0;
+    transition: opacity 0.1s ease;
+}
+
+#seekBar:hover::-moz-range-thumb {
+    opacity: 1;
+}

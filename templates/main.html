@@ -1,0 +1,24 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Spotify Clone{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    
+    <link rel="stylesheet" href="{% static 'css/nav.css' %}">
+    <link rel="stylesheet" href="{% static 'css/left.css' %}">
+    <link rel="stylesheet" href="{% static 'css/middle.css' %}">
+    <link rel="stylesheet" href="{% static 'css/right.css' %}">
+    <link rel="stylesheet" href="{% static 'css/footer.css' %}">
+
+</head>
+<body>
+
+    {% block content %}
+    {% endblock %}
+    <script src="{% static 'js/player.js' %}"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

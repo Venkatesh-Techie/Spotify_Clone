@@ -1,0 +1,48 @@
+{% load static %}
+<nav class="navbar">
+    <div class="nav-left">
+        <button class="icon-btn logo-btn" title="Spotify">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="#ffffff">
+                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141 4.32-1.32 9.719-.66 13.439 1.62.361.181.54.78.301 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.6.18-1.2.72-1.38C8.64 5.82 15.72 6.12 20.101 8.7c.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.56.3z"/>
+            </svg>
+        </button>
+        <button class="icon-btn home-btn" title="Home">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="#ffffff">
+                <path d="M12.5 3.247a1 1 0 0 0-1 0L2 8.579l.984 1.703L4 9.747V19.5A1.5 1.5 0 0 0 5.5 21h4A1.5 1.5 0 0 0 11 19.5v-4h2v4a1.5 1.5 0 0 0 1.5 1.5h4a1.5 1.5 0 0 0 1.5-1.5V9.747l1.016.535L22 8.579l-9.5-5.332z"/>
+            </svg>
+        </button>
+    </div>
+
+    <div class="nav-search">
+        <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="#888">
+            <path d="M10.5 3a7.5 7.5 0 1 0 4.65 13.39l5.23 5.23 1.42-1.42-5.23-5.23A7.5 7.5 0 0 0 10.5 3zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11z"/>
+        </svg>
+        <input type="text" placeholder="What do you want to play?">
+        <button class="icon-btn cart-btn" title="Browse">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="#ffffff">
+                <path d="M4 4h16v4H4V4zm0 6h16v10H4V10zm4 2v6h8v-6H8z"/>
+            </svg>
+        </button>
+    </div>
+
+    <div class="nav-right">
+        <button class="premium-btn">Explore Premium</button>
+        <button class="install-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="#ffffff">
+                <path d="M12 3v10.586l3.293-3.293 1.414 1.414L12 17.414l-4.707-5.707 1.414-1.414L12 13.586V3h0zM5 19h14v2H5v-2z"/>
+            </svg>
+            Install App
+        </button>
+        <button class="icon-btn" title="Notifications">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="#ffffff">
+                <path d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22zm7-6v-5a7 7 0 0 0-5-6.71V3a2 2 0 0 0-4 0v1.29A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2z"/>
+            </svg>
+        </button>
+        <button class="icon-btn" title="Friends">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="#ffffff">
+                <path d="M16 11c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 3-1.34 3-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5C15 14.17 10.33 13 8 13zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+            </svg>
+        </button>
+        <button class="avatar-btn">B</button>
+    </div>
+</nav>
