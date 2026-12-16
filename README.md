@@ -2,14 +2,16 @@
 
 A responsive Spotify-inspired web application built with **Python**, **Django**, **HTML5**, **CSS3**, and **JavaScript**. Designed to replicate a modern streaming interface, it supports interactive audio and video playback, custom media controls, and organized static asset management.
 
+🔗 **Live Demo:** [https://spotify-clone-471i.onrender.com](https://spotify-clone-471i.onrender.com)
+
 ---
 
 ## ✨ Key Features
 
-- **Interactive Audio & Video Playback:** Custom JavaScript media player supporting play, pause, track switching, and progress tracking across local audio and video libraries.
-- **Spotify-Inspired Responsive UI:** Clean dark-theme layout built with HTML5, CSS3, and Django templates (`main.html`) for seamless desktop and mobile viewing.
+- **Interactive Audio & Video Playback:** Custom JavaScript media player supporting play, pause, track switching, volume control, and progress tracking across audio and video libraries.
+- **Spotify-Inspired Responsive UI:** Clean dark-theme layout built with HTML5, CSS3, and Django templates (`main.html`) featuring album cards, playlists, and track details for desktop and mobile viewing.
 - **Structured Django Architecture:** Separates core project configuration (`spotify`) from application views, routing, and templates (`home`).
-- **Organized Media & Static Assets:** Dedicated static pipelines for `audios`, `videos`, `images`, `css`, and `js` files.
+- **Cloud-Hosted Static Asset Delivery:** Configured with WhiteNoise and Gunicorn on Render to serve `audios`, `videos`, `images`, `css`, and `js` files in production.
 
 ---
 
@@ -18,7 +20,7 @@ A responsive Spotify-inspired web application built with **Python**, **Django**,
 - **Backend:** Python, Django
 - **Frontend:** HTML5, CSS3, Vanilla JavaScript, Django Template Language
 - **Media & Assets:** HTML5 Audio/Video APIs
-- **Version Control:** Git, GitHub
+- **Deployment & Server:** Gunicorn, WhiteNoise, Render, Git, GitHub
 
 ---
 
@@ -39,7 +41,8 @@ spotify_project/
 ├── spotify/                # Django project settings & WSGI/ASGI config
 ├── templates/
 │   └── main.html           # Base/main entry template
-└── manage.py               # Django management CLI
+├── manage.py               # Django management CLI
+└── requirements.txt        # Python dependencies
 ```
 
 ---
